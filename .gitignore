@@ -1,0 +1,6 @@
+# Binaries are distributed via GitHub Releases, never committed
+*.exe
+bin/
+obj/
+publish/
+*.user
