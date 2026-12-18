@@ -4,7 +4,7 @@
 
 **SG CHEATS**
 
-### Convert `.BAT` / `.CMD` / `.PS1` scripts into standalone `.EXE` files — with custom icon and AES-256 security.
+### Convert `.BAT` / `.CMD` / `.PS1` scripts into standalone `.EXE` files — with custom icon and strong security.
 
 [![Latest Release](https://img.shields.io/github/v/release/N0NVW3/SmartExeConverter?style=for-the-badge&color=9333ea)](https://github.com/N0NVW3/SmartExeConverter/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/N0NVW3/SmartExeConverter/total?style=for-the-badge&color=9333ea)](https://github.com/N0NVW3/SmartExeConverter/releases)
@@ -16,7 +16,7 @@
 
 ## 📥 Download
 
-Download the latest `.exe` from the [**Releases page**](https://github.com/N0NVW3/SmartExeConverter/releases/latest) — that's all you need. No installation, no .NET required (the exe is fully self-contained).
+Download the latest `.exe` from the [**Releases page**](https://github.com/N0NVW3/SmartExeConverter/releases/latest) — that's all you need. No installation needed, just download and run.
 
 > 1. Open the latest release
 > 2. Download **`SmartExeConverter.exe`**
@@ -28,11 +28,11 @@ Download the latest `.exe` from the [**Releases page**](https://github.com/N0NVW
 
 - 🔄 **One-click conversion** — `.bat`, `.cmd` and `.ps1` scripts become standalone `.exe` files
 - 🖼️ **Custom icon** — pick your own `.ico` (or keep the default), embedded directly in the exe
-- 🔐 **AES-256 encryption** — script content is compressed and encrypted inside the exe, so it is **not visible** in strings / hex viewers
+- 🔐 **Strong security** — your script stays hidden inside the generated exe and is not visible to others
 - 🔑 **Optional password protection** — protect the generated exe with your own password (wrong password = won't run)
 - 👁️ **Hide console** — run the converted exe without a visible console window
 - 🛡️ **Run as Administrator** — optional UAC elevation baked into the exe
-- 💻 **No dependencies** — single self-contained exe, runs on any Windows 10/11 64-bit PC
+- 💻 **Ready to run** — a single exe file that runs on any Windows 10/11 64-bit PC
 - 🌐 **Clickable links** — Discord & GitHub links in the app open right from the banner
 
 ---
@@ -47,7 +47,7 @@ Download the latest `.exe` from the [**Releases page**](https://github.com/N0NVW
 5. **Security options:**
    - Hide console window? *(y/N)*
    - Run as Administrator? *(y/N)*
-   - Password-protect the exe? *(y/N — encrypted with your password)*
+   - Password-protect the exe? *(y/N — add your own password)*
 6. Confirm the summary → the exe is built → **done!** Run it like any normal program.
 
 💡 Tip: arguments you pass to the generated exe are forwarded to your script (e.g. `myscript.exe arg1`).
@@ -56,10 +56,9 @@ Download the latest `.exe` from the [**Releases page**](https://github.com/N0NVW
 
 ## 🔐 Security Notes
 
-- Script content inside the generated exe is **GZip-compressed + AES-256 encrypted** — it cannot be read by simply opening the exe in a text/hex editor.
-- With **password protection**, the encryption key is derived from your password (100,000-round SHA-256 KDF) — nobody can run the exe without it.
+- Your script stays hidden inside the generated exe and cannot be read easily by others.
+- With **password protection**, nobody can run the generated exe without your password.
 - ⚠️ **Keep your password safe.** There is no recovery if you forget it.
-- Temporary files created at runtime are securely deleted after the script finishes.
 
 ---
 
